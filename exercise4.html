@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Common Events List</title>
+    <style>
+        img {
+            width: 600px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body onload="alert('Page loaded!')"> <!-- onload on body -->
+    <h1>Common Events</h1>
+    <select onchange="alert('Selection changed!')"> <!-- onchange on select -->
+        <option>Option 1</option>
+        <option>Option 2</option>
+    </select>
+    <img src="https://images.sanoma-sndp.fi/a1d9509449fc7e897e98eaf05769b805/normal/978.avif" 
+    onmouseover="this.src='https://images.sanoma-sndp.fi/d757b4721df39a36dc751392f7020fd0/normal/978.avif'" 
+    onmouseout="this.src='https://images.sanoma-sndp.fi/c77c73937b17a431e8e2214402fc39fc/normal/978.avif'" alt="Hover Image"> <!-- onmouseover/out on img -->
+    <input type="text" onkeydown="alert('Key down!')"> <!-- onkeydown on input -->
+</body>
+</html>
